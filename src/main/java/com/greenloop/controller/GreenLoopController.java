@@ -42,4 +42,28 @@ public class GreenLoopController {
             return "login";
         }
     }
+    @GetMapping("/register")
+public String register() {
+    return "register";
+}
+
+@PostMapping("/register")
+public String processRegister(
+        @RequestParam String name,
+        @RequestParam String email,
+        @RequestParam String password,
+        Model model) {
+
+    try {
+        User user = new User(name, email, password);
+        userService.registerUser(user);
+
+        return "redirect:/login";
+
+    } catch (RuntimeException e) {
+        model.addAttribute("error", e.getMessage());
+        return "register";
+    }
+}
+
 }
