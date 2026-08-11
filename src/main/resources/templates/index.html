@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GreenLoop | Give Things a Second Life</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7f2;
+            color: #263326;
+        }
+
+        /* Navigation */
+        nav {
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 8%;
+            background-color: white;
+            border-bottom: 1px solid #e5e8e2;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #2f7d32;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #2f7d32;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 8%;
+            background: linear-gradient(135deg, #eef7e9, #ffffff);
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #2f7d32;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #626b62;
+            margin-bottom: 30px;
+        }
+
+        /* Buttons */
+        .buttons a {
+            display: inline-block;
+            padding: 13px 22px;
+            margin-right: 10px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .primary {
+            background-color: #2f7d32;
+            color: white;
+        }
+
+        .primary:hover {
+            background-color: #246327;
+        }
+
+        .secondary {
+            border: 1px solid #2f7d32;
+            color: #2f7d32;
+            background-color: white;
+        }
+
+        .secondary:hover {
+            background-color: #eef7e9;
+        }
+
+        /* Hero Card */
+        .hero-card {
+            width: 350px;
+            height: 300px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 100px;
+        }
+
+        /* Section */
+        .section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .section > p {
+            color: #687168;
+            margin-bottom: 35px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 250px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+            text-align: left;
+        }
+
+        .card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #6d756d;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #263326;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Mobile */
+        @media (max-width: 800px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 40px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-card {
+                width: 280px;
+                height: 220px;
+            }
+
+            nav {
+                padding: 0 5%;
+            }
+
+            nav a {
+                margin-left: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+
+        <div class="logo">
+            🌱 GreenLoop
+        </div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Browse</a>
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                Give Things a
+                <span>Second Life.</span>
+            </h1>
+
+            <p>
+                GreenLoop is a community marketplace where people
+                can sell, exchange, or give away things they no longer need.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#" class="primary">
+                    Browse Items
+                </a>
+
+                <a href="#" class="secondary">
+                    List an Item
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+            ♻️
+        </div>
+
+    </section>
+
+
+    <!-- How It Works -->
+    <section class="section">
+
+        <h2>
+            How GreenLoop Works
+        </h2>
+
+        <p>
+            A simple way to reduce waste and reuse what already exists.
+        </p>
+
+
+        <div class="cards">
+
+            <!-- Card 1 -->
+            <div class="card">
+
+                <div class="icon">
+                    📦
+                </div>
+
+                <h3>
+                    List
+                </h3>
+
+                <p>
+                    List items you no longer need and give them
+                    another chance to be useful.
+                </p>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="card">
+
+                <div class="icon">
+                    🔍
+                </div>
+
+                <h3>
+                    Discover
+                </h3>
+
+                <p>
+                    Find useful items listed by people in
+                    the GreenLoop community.
+                </p>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="card">
+
+                <div class="icon">
+                    🤝
+                </div>
+
+                <h3>
+                    Connect
+                </h3>
+
+                <p>
+                    Send a request to buy, exchange,
+                    or receive an item.
+                </p>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="card">
+
+                <div class="icon">
+                    🌍
+                </div>
+
+                <h3>
+                    Reuse
+                </h3>
+
+                <p>
+                    Keep useful products out of landfills
+                    and help create a sustainable community.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 GreenLoop — Reuse. Exchange. Reduce.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
