@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: greenloop-app
+
 spec:
   replicas: 2
 
@@ -23,8 +24,10 @@ spec:
     spec:
       containers:
         - name: greenloop-app
-          image: greenloop-app:latest
-          imagePullPolicy: Never
+
+          image: 019621594586.dkr.ecr.us-east-1.amazonaws.com/greenloop-app:latest
+
+          imagePullPolicy: Always
 
           ports:
             - containerPort: 8081
@@ -79,6 +82,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: greenloop-app
+
 spec:
   selector:
     app: greenloop-app
@@ -87,4 +91,4 @@ spec:
     - port: 8081
       targetPort: 8081
 
-  type: NodePort
+  type: LoadBalancer
